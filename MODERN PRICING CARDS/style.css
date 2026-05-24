@@ -1,0 +1,46 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.pricing-container{
+    margin-top: 80px;
+}
+
+.card{
+    width: 280px;
+    background-color: white;
+    display: inline-block;
+    margin: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.card h2{
+    margin-bottom: 20px;
+}
+
+.card h1{
+    margin-bottom: 20px;
+    color: blue;
+}
+
+.card p{
+    margin-bottom: 15px;
+}
+
+.card button{
+    padding: 12px 20px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+
